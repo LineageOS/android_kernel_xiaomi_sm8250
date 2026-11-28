@@ -209,7 +209,7 @@
 #define RECHG_MODE 0x4
 
 //fw version to update
-#define FW_VERSION 0x25
+#define FW_VERSION 0x23
 
 //add for crc verify
 #define CRC_VERIFY_LOW 0x22
