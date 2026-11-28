@@ -16,6 +16,24 @@
       "message": "just asking, no updated driver that matches with that newer firmware version by default?",
       "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6295837_0146dc06",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33916
+      },
+      "writtenOn": "2026-11-28T23:27:54Z",
+      "side": 1,
+      "message": "cas has 0x25 firmware, but I\u0027m not sure about compatibility. official xiaomi micode kernel source is at 0x23 for umi/cmi",
+      "parentUuid": "a3b6c7a8_90057acc",
+      "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
