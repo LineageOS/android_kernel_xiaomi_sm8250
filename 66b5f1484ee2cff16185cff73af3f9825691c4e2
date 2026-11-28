@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3b6c7a8_90057acc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32245
+      },
+      "writtenOn": "2026-11-28T20:15:04Z",
+      "side": 1,
+      "message": "just asking, no updated driver that matches with that newer firmware version by default?",
+      "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
