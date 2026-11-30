@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0033786b_5141d736",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38072
+      },
+      "writtenOn": "2026-11-30T09:09:30Z",
+      "side": 1,
+      "message": "\n@chrmhoffmann@gmail.com\n \n@bosconovic@gmail.com\n \n@seba@sebaubuntu.dev\n\nreview please",
+      "revId": "ce8efb4d10f2a9962f3d35b5aaafbcb945670c9d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
