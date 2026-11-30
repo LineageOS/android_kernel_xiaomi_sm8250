@@ -34,6 +34,24 @@
       "parentUuid": "a3b6c7a8_90057acc",
       "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60d0a351_515ab586",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34491
+      },
+      "writtenOn": "2026-11-30T11:47:22Z",
+      "side": 1,
+      "message": "Observed on thyme:\n\nidtp9415 5-003b: idtp9220_fw_download_work: RX_FW version 2.5.1.23\n\ncat /sys/class/power_supply/wireless/wireless_fw_version\n0x25",
+      "parentUuid": "c6295837_0146dc06",
+      "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
