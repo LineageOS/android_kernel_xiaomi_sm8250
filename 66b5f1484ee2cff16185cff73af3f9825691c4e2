@@ -124,6 +124,24 @@
       "parentUuid": "a5a2d217_ff661ac6",
       "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fa21a1e_b4ce1eae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33916
+      },
+      "writtenOn": "2026-12-06T17:05:37Z",
+      "side": 1,
+      "message": "Thank you for the update. Great to have confirmation",
+      "parentUuid": "793fc772_b7273d7c",
+      "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
