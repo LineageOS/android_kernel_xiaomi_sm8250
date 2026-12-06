@@ -70,6 +70,24 @@
       "parentUuid": "60d0a351_515ab586",
       "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "174decec_6ff74c25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34491
+      },
+      "writtenOn": "2026-12-06T14:19:33Z",
+      "side": 1,
+      "message": "thyme and alioth are on the same tag\n\nhttps://github.com/MiCode/Xiaomi_Kernel_OpenSource/tree/alioth-r-oss",
+      "parentUuid": "cd446214_12b5d538",
+      "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
