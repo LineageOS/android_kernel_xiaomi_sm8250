@@ -106,6 +106,24 @@
       "parentUuid": "174decec_6ff74c25",
       "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "793fc772_b7273d7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34491
+      },
+      "writtenOn": "2026-12-06T15:13:31Z",
+      "side": 1,
+      "message": "https://gist.github.com/Flicker372/dbfc135dafc3f1d490676534b6f174c5\n\npython3 extract_thyme_idtp9415_fw.py /home/flicker/rom/DumprX/10s/boot/kernel \\\n  --out-bin idtp9415_fw.bin \\\n  --out-h idtp9415_fw.h\n  \nThe firmware I extracted from thyme\u0027s stock ROM 1.0.4.0 is identical to the 0x23 version in OSS. By analyzing the driver, I found that after a successful firmware update, the value of `/sys/class/power_supply/wireless/wireless_fw_version` comes directly from `#define FW_VERSION`(0x25), so I believe the 0x25 firmware for thyme/cmi/umi doesn\u0027t exist at all. After merging the commit in this topic, this node reports 0x23.",
+      "parentUuid": "a5a2d217_ff661ac6",
+      "revId": "66b5f1484ee2cff16185cff73af3f9825691c4e2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
