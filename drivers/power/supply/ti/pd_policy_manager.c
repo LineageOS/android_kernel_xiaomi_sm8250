@@ -1049,6 +1049,18 @@ static int usbpd_pm_fc2_charge_algo(struct usbpd_pm *pdpm)
 
 	effective_fcc_val = usbpd_get_effective_fcc_val(pdpm);
 
+	/*
+	 * FCC voted to 0 means charging is disabled (for example by
+	 * charging_bypass). The charge pump does not follow the main charger's
+	 * votes, so leave flash charging; PD_PM_STATE_ENTRY does not start it
+	 * again until FCC is restored.
+	 */
+	if (pdpm->fcc_votable &&
+	    get_effective_result(pdpm->fcc_votable) == 0) {
+		pr_info("effective fcc is 0, stop flash charging\n");
+		return PM_ALGO_RET_CHG_DISABLED;
+	}
+
 	if (effective_fcc_val > 0) {
 		curr_fcc_limit =
 			min(pm_config.bat_curr_lp_lmt, effective_fcc_val);
