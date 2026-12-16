@@ -171,6 +171,22 @@ static int cp_get_effective_fcc_val(pm_t pm_state)
 	return effective_fcc_val;
 }
 
+/*
+ * FCC voted to 0 means charging is disabled (for example by charging_bypass).
+ * The charge pump does not follow the main charger's votes, so it must not
+ * run then.
+ */
+static bool cp_is_charging_disabled(void)
+{
+	if (!pm_state.fcc_votable)
+		pm_state.fcc_votable = find_votable("FCC");
+
+	if (!pm_state.fcc_votable)
+		return false;
+
+	return get_effective_result(pm_state.fcc_votable) == 0;
+}
+
 static struct power_supply *cp_get_fc_psy(void)
 {
 	if (!pm_state.fc_psy) {
@@ -934,6 +950,9 @@ static int cp_flash2_charge(unsigned int port)
 	else if (pm_state.night_charging) {
 		pr_info("night charging feature is enabled!\n");
 		return CP_ENABLE_FAIL;
+	} else if (cp_is_charging_disabled()) {
+		pr_info("charging is disabled, stop flash charging\n");
+		return CP_ENABLE_FAIL;
 	} else if (thermal_level >= MAX_THERMAL_LEVEL ||
 		   pm_state.is_temp_out_fc2_range) {
 		pr_info("thermal level too high or batt temp is out of fc2 range\n");
@@ -1054,7 +1073,8 @@ void cp_statemachine(unsigned int port)
 			msleep(100);
 			if (thermal_level >= MAX_THERMAL_LEVEL ||
 			    pm_state.night_charging ||
-			    pm_state.is_temp_out_fc2_range) {
+			    pm_state.is_temp_out_fc2_range ||
+			    cp_is_charging_disabled()) {
 				cp_move_state(CP_STATE_SW_ENTRY);
 				pr_info("thermal too high or batt temp out of range or slowly charging, waiting...\n");
 			} else if (pm_state.bq2597x.vbat_volt <
@@ -1099,6 +1119,11 @@ void cp_statemachine(unsigned int port)
 
 		if (cp_enable_fail_count > 3) {
 			pr_info("cp closed 3 times\n");
+			break;
+		}
+
+		if (cp_is_charging_disabled()) {
+			pr_info("charging is disabled, stay on switch charger\n");
 			break;
 		}
 		pm_state.is_temp_out_fc2_range =
